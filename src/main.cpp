@@ -50,13 +50,13 @@ bool servo_movement_correction(int v1, int v2, Servo& myServo){
 
   } else if (v1 > v2){
     myServo.write(125); // Continuous Servo move CCW direction
-    delay(500);
+    delay(100);
     myServo.write(90); // Stop the Servo
     return false;
 
   } else {
     myServo.write(45); // Continuous Servo move CW direction
-    delay(500);
+    delay(100);
     myServo.write(90); // Stop the Servo
     return false;
 
